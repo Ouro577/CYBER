@@ -1,3 +1,9 @@
+import SignUp from "./screens/SignUp";
+
 export default function App() {
-  return 0;
+  return (
+    <>
+      <SignUp />
+    </>
+  );
 }
